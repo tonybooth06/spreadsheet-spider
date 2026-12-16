@@ -9,6 +9,9 @@
   },
   "homepage": "https://github.com/tonybooth06/spreadsheet-spider",
   "repository": "https://github.com/tonybooth06/spreadsheet-spider",
+  "documentationUrl": "https://github.com/tonybooth06/spreadsheet-spider#readme",
+  "supportUrl": "https://github.com/tonybooth06/spreadsheet-spider/issues",
+  "privacyPolicyUrl": "https://github.com/tonybooth06/spreadsheet-spider/blob/main/PRIVACY.md",
   "license": "MIT",
   "keywords": [
     "excel",
