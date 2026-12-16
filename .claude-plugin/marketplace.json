@@ -1,0 +1,18 @@
+{
+  "name": "spreadsheet-spider",
+  "owner": {
+    "name": "Tony Booth",
+    "url": "https://github.com/tonybooth06"
+  },
+  "plugins": [
+    {
+      "name": "spreadsheet-spider",
+      "source": "./",
+      "description": "Audit, map and compare Excel workbooks and CSVs, including binary .xlsb files. Finds errors, duplicate IDs, numbers stored as text, blanks, outliers and what changed between versions, with every finding cited to its exact cell.",
+      "version": "1.0.0"
+    }
+  ],
+  "metadata": {
+    "description": "Spreadsheet Spider: audit and compare Excel workbooks and CSVs, every finding cited to its cell."
+  }
+}

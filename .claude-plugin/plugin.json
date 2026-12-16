@@ -1,0 +1,26 @@
+{
+  "name": "spreadsheet-spider",
+  "displayName": "Spreadsheet Spider",
+  "version": "1.0.0",
+  "description": "Audit, map and compare Excel workbooks and CSVs, including binary .xlsb files. Finds errors, duplicate IDs, numbers stored as text, blanks, outliers and what changed between versions, with every finding cited to its exact cell.",
+  "author": {
+    "name": "Tony Booth",
+    "url": "https://github.com/tonybooth06"
+  },
+  "homepage": "https://github.com/tonybooth06/spreadsheet-spider",
+  "repository": "https://github.com/tonybooth06/spreadsheet-spider",
+  "license": "MIT",
+  "keywords": [
+    "excel",
+    "xlsx",
+    "xlsb",
+    "csv",
+    "spreadsheet",
+    "audit",
+    "data-quality",
+    "compare",
+    "reconcile",
+    "data-cleaning"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}
