@@ -7,7 +7,7 @@
   "plugins": [
     {
       "name": "spreadsheet-spider",
-      "source": "./",
+      "source": "./plugin",
       "description": "Audit, map and compare Excel workbooks and CSVs, including binary .xlsb files. Finds errors, duplicate IDs, numbers stored as text, blanks, outliers and what changed between versions, with every finding cited to its exact cell.",
       "version": "1.0.0"
     }

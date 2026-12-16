@@ -26,7 +26,7 @@ On older versions, add the marketplace first:
 | Command | What you get |
 |---|---|
 | `/spreadsheet-spider:audit sales.xlsx` | Errors, issues, outliers, highs and lows on every sheet, each cited to its cell |
-| `/spreadsheet-spider:compare old.xlsx new.xlsx --key "Order ID"` | Rows added, rows removed and every changed cell between two versions, with the difference |
+| `/spreadsheet-spider:compare old.xlsx new.xlsx "Order ID"` | Rows added, rows removed and every changed cell between two versions, with the difference |
 | Just ask | "What's in this workbook?", "Why doesn't this total match?", "What changed since last month's file?" The skill loads on its own whenever a spreadsheet is involved |
 
 ## Example
@@ -65,11 +65,22 @@ Added: INV-2000    Removed: INV-1009
 
 ## How it works, and what it runs
 
-- The plugin adds one skill (`skills/spreadsheet-spider`) and two commands (`commands/audit.md`, `commands/compare.md`).
-- Claude runs a readable Python script, `skills/spreadsheet-spider/scripts/spider.py`, on your computer.
-- To read Excel files the script uses the open-source library [python-calamine](https://pypi.org/project/python-calamine/). If it isn't installed, Claude installs it from PyPI with `pip install python-calamine`. That install is the only network access the plugin needs.
-- Your files are read locally and are never uploaded or sent anywhere by this plugin. The script only reads your spreadsheet and prints a report; the export command writes a CSV only where you tell it to.
-- There are no hooks, no MCP servers, no background processes and no credentials.
+- The plugin lives in the `plugin/` folder: one skill (`plugin/skills/spreadsheet-spider/SKILL.md`) and two commands (`plugin/commands/audit.md`, `plugin/commands/compare.md`). It is instructions only: no scripts, hooks, MCP servers, background processes or credentials.
+- The skill gives Claude exact, repeatable rules for every check, and Claude carries them out with its own code on your computer.
+- To read Excel files, Claude uses the open-source library [python-calamine](https://pypi.org/project/python-calamine/). If it isn't installed, Claude installs it from PyPI with `pip install python-calamine`. That install is the only network access needed.
+- Your files are read locally and are never uploaded or sent anywhere by this plugin. The original file is never changed; fixes go into a cleaned copy only if you ask.
+
+## Command-line tool (optional)
+
+Prefer a script you can run yourself, outside Claude? `tools/spider.py` applies the same checks from the terminal. It is not part of the plugin.
+
+```bash
+pip install python-calamine
+python tools/spider.py sheets data.xlsb
+python tools/spider.py audit data.xlsx --all --format md
+python tools/spider.py compare last_week.xlsx this_week.xlsx --key "Invoice ID"
+python tools/spider.py export data.xlsb --sheet Daily --out daily.csv
+```
 
 ## Limits
 
