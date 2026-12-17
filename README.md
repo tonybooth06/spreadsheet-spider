@@ -1,5 +1,11 @@
 # Spreadsheet Spider
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE) ![Claude Code plugin](https://img.shields.io/badge/Claude%20Code-plugin-d97757) ![Reads xlsx xlsb csv](https://img.shields.io/badge/reads-.xlsx%20.xlsb%20.csv-1f7a4c)
+
+![Spreadsheet Spider finding a duplicate invoice, an outlier and a blank cell, each with its exact cell (example data)](docs/demo.gif)
+
+**[Try it in your browser](https://claude.ai/artifact/MCaXSXmDu65mDjCgvMB5ic)**: drop in any workbook, nothing is uploaded. Then install the plugin to run it inside Claude.
+
 **Find what's wrong in any spreadsheet in seconds, with the exact cell for every problem.**
 
 Hand Claude a workbook and say "check this." The spider crawls every sheet and comes back with the duplicate IDs that double count, the numbers typed as text that SUM quietly skips, the #N/A buried in row 3,000, the blank in a column that should be full, and the values that look nothing like the rest. Every finding comes with its address, like `Invoices!C11`, so you can check it yourself in two seconds.
