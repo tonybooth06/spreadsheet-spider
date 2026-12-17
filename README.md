@@ -8,18 +8,14 @@ It also reads **binary .xlsb workbooks**, the format big finance, supply chain a
 
 ## Install
 
-In Claude Code:
-
-```
-/plugin install spreadsheet-spider --marketplace tonybooth06/spreadsheet-spider
-```
-
-On older versions, add the marketplace first:
+In Claude Code, run these two commands:
 
 ```
 /plugin marketplace add tonybooth06/spreadsheet-spider
 /plugin install spreadsheet-spider@spreadsheet-spider
 ```
+
+Then hand Claude a spreadsheet and say "check this", or run `/spreadsheet-spider:audit yourfile.xlsx`.
 
 ## What it does
 
