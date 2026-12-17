@@ -23,6 +23,8 @@ In Claude Code, run these two commands:
 
 Then hand Claude a spreadsheet and say "check this", or run `/spreadsheet-spider:audit yourfile.xlsx`.
 
+No spreadsheet handy? Try it on [`examples/invoices_example.xlsx`](examples/invoices_example.xlsx), an invoice workbook (example data) with six problems planted in it.
+
 ## What it does
 
 | Command | What you get |
